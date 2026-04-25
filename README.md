@@ -116,5 +116,5 @@ I also value collaboration, execution, and responsibility. Outside technical wor
 </div>
 
 <p align="center">
-  <sub>Replace <code>SmashDreams</code> with your actual GitHub username before publishing. | 发布前请将 <code>YOUR_GITHUB_USERNAME</code> 替换为你的真实 GitHub 用户名。</sub>
+  <sub>Replace <code>SmashDreams</code> </sub>
 </p>
