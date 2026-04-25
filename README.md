@@ -116,5 +116,5 @@ I also value collaboration, execution, and responsibility. Outside technical wor
 </div>
 
 <p align="center">
-  <sub>Replace <code>SmashDreams</code> </sub>
+  <sub><code>SmashDreams</code> </sub>
 </p>
